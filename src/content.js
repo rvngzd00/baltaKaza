@@ -77,7 +77,6 @@ export const copy = {
     hello: 'Hello Baltā Kaza,',
     request: 'I would like to reserve a table. Could you confirm availability?',
     call: 'Call instead',
-    demo: 'Design preview · Illustrative imagery',
     imageLabel: 'Restaurant highlights',
   },
   lv: {
@@ -150,7 +149,6 @@ export const copy = {
     hello: 'Labdien, Baltā Kaza!',
     request: 'Vēlos rezervēt galdiņu. Vai varat apstiprināt pieejamību?',
     call: 'Zvanīt',
-    demo: 'Dizaina priekšskatījums · Ilustratīvi attēli',
     imageLabel: 'Restorāna attēli',
   },
 }

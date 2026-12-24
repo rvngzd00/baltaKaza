@@ -367,8 +367,7 @@ function Visit({ t, book }) {
         </div>
         <div>
           <span>© Baltā Kaza</span>
-          <span>{t.demo}</span>
-          <strong>CRAFTED BY RVNGZD ©</strong>
+          <strong>CRAFTED BY RVNGZD®</strong>
         </div>
       </footer>
     </>
